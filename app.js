@@ -7,7 +7,7 @@ const DOWNLOAD_OVERRIDES = {
   setup: 'https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe',
   portable: 'https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent.exe',
   msi: 'https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-1.0.0.msi',
-  android: 'https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-v1.0.0.apk',
+  android: 'https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-v2.0.0.apk',
 };
 
 const toastEl = document.getElementById('toast');
@@ -54,7 +54,7 @@ let hashes = {
   setup: '3f5f772d6f791673e52f294aa5521bee9402aa09650dbdb2a2698f101b0252a5',
   portable: 'ff2def69e7614a9b5bc6021b67f25cba00eaabda011877034f7ff07c65738a30',
   msi: '64ecda400a48059321e6f276d38b04bf5670d6b123553620e735936ea5140681',
-  android: '4f5a0114274d66e28c960508d4a74af51b9e7df1994a2daab78908a51300b3d2',
+  android: 'd543eb993bab091526f343d4d345c60336d7377966972904d9a074522dc000eb',
 };
 
 function applyDownloadUrls(manifest) {
@@ -105,7 +105,7 @@ document.querySelectorAll('a[data-dl-key]').forEach((a) => {
       : a.dataset.dlKey === 'portable'
       ? 'UltraSpeedTorrent.exe'
       : a.dataset.dlKey === 'android'
-      ? 'UltraSpeedTorrent-v1.0.0.apk'
+      ? 'UltraSpeedTorrent-v2.0.0.apk'
       : 'UltraSpeedTorrent-1.0.0.msi';
     if (dlModal && dlModalFile && dlModalRetry) {
       dlModalFile.textContent = label;
