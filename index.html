@@ -146,7 +146,7 @@
         </p>
 
         <div class="hero-cta-row">
-          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" class="btn btn-primary btn-lg" data-dl-key="setup">
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" download="UltraSpeedTorrent-Setup.exe" class="btn btn-primary btn-lg" data-dl-key="setup">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>
               <strong>Download Setup Wizard</strong>
@@ -154,7 +154,7 @@
             </span>
           </a>
 
-          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent.exe" class="btn btn-secondary btn-lg" data-dl-key="portable">
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent.exe" download="UltraSpeedTorrent.exe" class="btn btn-secondary btn-lg" data-dl-key="portable">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
             Portable EXE
           </a>
@@ -456,7 +456,7 @@
             <span>Windows 10/11</span>
             <span>x64</span>
           </div>
-          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" class="btn btn-primary btn-block" data-dl-key="setup">
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" download="UltraSpeedTorrent-Setup.exe" class="btn btn-primary btn-block" data-dl-key="setup">
             Download Setup Wizard
           </a>
         </article>
@@ -474,7 +474,7 @@
             <span>Windows 10/11</span>
             <span>No Install</span>
           </div>
-          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent.exe" class="btn btn-secondary btn-block" data-dl-key="portable">
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent.exe" download="UltraSpeedTorrent.exe" class="btn btn-secondary btn-block" data-dl-key="portable">
             Download Portable EXE
           </a>
         </article>
@@ -492,7 +492,7 @@
             <span>Windows 10/11</span>
             <span>MSI</span>
           </div>
-          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-1.0.0.msi" class="btn btn-secondary btn-block" data-dl-key="msi">
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-1.0.0.msi" download="UltraSpeedTorrent-1.0.0.msi" class="btn btn-secondary btn-block" data-dl-key="msi">
             Download MSI Installer
           </a>
         </article>
@@ -593,7 +593,7 @@
           <h2>Ready for Faster, Cleaner Downloads?</h2>
           <p>Download UltraSpeedTorrent v1.0.0 free for Windows 10 &amp; 11 — takes less than 15 seconds.</p>
         </div>
-        <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" class="btn btn-white btn-lg" data-dl-key="setup">
+        <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" download="UltraSpeedTorrent-Setup.exe" class="btn btn-white btn-lg" data-dl-key="setup">
           Free Download
         </a>
       </div>
@@ -622,6 +622,26 @@
     </div>
   </footer>
 
+  <div class="dl-modal" id="dlModal" role="dialog" aria-live="polite" aria-hidden="true">
+    <div class="dl-modal-card">
+      <button class="dl-modal-close" id="dlModalClose" type="button" aria-label="Close">×</button>
+      <div class="dl-modal-head">
+        <img src="./assets/logo.png" alt="" />
+        <div>
+          <strong id="dlModalTitle">Download started in your browser</strong>
+          <small id="dlModalFile">UltraSpeedTorrent-Setup.exe</small>
+        </div>
+      </div>
+      <ol class="dl-modal-steps">
+        <li>Watch your browser's <strong>Downloads</strong> bar for the file to finish saving.</li>
+        <li>Click the downloaded file to launch UltraSpeedTorrent.</li>
+        <li>If Windows SmartScreen shows a notice, click <strong>More info → Run anyway</strong>.</li>
+      </ol>
+      <p class="dl-modal-retry">
+        Didn't start automatically? <a id="dlModalRetry" href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" download>Click here to download again</a>.
+      </p>
+    </div>
+  </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="./app.js"></script>
 </body>

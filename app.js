@@ -85,7 +85,17 @@ fetch('./downloads-manifest.json')
   .then((m) => { if (m) applyDownloadUrls(m); })
   .catch(() => { /* Static fallback values remain active on file:// */ });
 
-// Download feedback toast
+// Download feedback — native browser direct download + helpful card
+const dlModal = document.getElementById('dlModal');
+const dlModalFile = document.getElementById('dlModalFile');
+const dlModalRetry = document.getElementById('dlModalRetry');
+const dlModalClose = document.getElementById('dlModalClose');
+let dlHideTimer;
+
+if (dlModalClose && dlModal) {
+  dlModalClose.addEventListener('click', () => dlModal.classList.remove('show'));
+}
+
 document.querySelectorAll('a[data-dl-key]').forEach((a) => {
   a.addEventListener('click', () => {
     const label = a.dataset.dlKey === 'setup'
@@ -93,7 +103,16 @@ document.querySelectorAll('a[data-dl-key]').forEach((a) => {
       : a.dataset.dlKey === 'portable'
       ? 'UltraSpeedTorrent.exe'
       : 'UltraSpeedTorrent-1.0.0.msi';
-    showToast(`Downloading ${label} — thank you for trying UltraSpeedTorrent!`);
+    if (dlModal && dlModalFile && dlModalRetry) {
+      dlModalFile.textContent = label;
+      dlModalRetry.href = a.href;
+      dlModalRetry.setAttribute('download', label);
+      dlModal.classList.add('show');
+      clearTimeout(dlHideTimer);
+      dlHideTimer = setTimeout(() => dlModal.classList.remove('show'), 14000);
+    } else {
+      showToast(`Downloading ${label} in your browser...`);
+    }
   });
 });
 

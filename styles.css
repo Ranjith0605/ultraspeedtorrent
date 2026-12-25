@@ -742,6 +742,46 @@ code {
   color: var(--muted);
 }
 
+/* Download started card */
+.dl-modal {
+  position: fixed;
+  right: 22px; bottom: 22px;
+  z-index: 110;
+  max-width: 390px;
+  width: calc(100% - 44px);
+  opacity: 0;
+  transform: translateY(16px) scale(0.98);
+  pointer-events: none;
+  transition: all 0.24s ease;
+}
+.dl-modal.show { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
+.dl-modal-card {
+  position: relative;
+  background: #ffffff;
+  border: 1.5px solid #bfdbfe;
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: 0 22px 54px rgba(29, 78, 216, 0.18);
+}
+.dl-modal-close {
+  position: absolute;
+  top: 10px; right: 12px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  color: var(--muted);
+  cursor: pointer;
+}
+.dl-modal-close:hover { color: var(--text); }
+.dl-modal-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; padding-right: 18px; }
+.dl-modal-head img { width: 38px; height: 38px; }
+.dl-modal-head strong { display: block; font-size: 14.5px; color: var(--text); }
+.dl-modal-head small { display: block; font-size: 12px; color: var(--blue); font-family: 'Cascadia Code', Consolas, monospace; font-weight: 600; }
+.dl-modal-steps { margin: 0 0 12px; padding-left: 18px; font-size: 12.8px; color: var(--sub); display: grid; gap: 5px; }
+.dl-modal-retry { margin: 0; font-size: 12.2px; color: var(--muted); }
+.dl-modal-retry a { color: var(--blue); font-weight: 700; text-decoration: none; }
+.dl-modal-retry a:hover { text-decoration: underline; }
+
 /* Toast */
 .toast {
   position: fixed;
