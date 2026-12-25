@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UltraSpeedTorrent — Blazing-Fast Free BitTorrent Client for Windows</title>
+  <meta name="description" content="Download UltraSpeedTorrent free for Windows 10/11. High-speed BitTorrent client with adaptive BDP pipelining, auto-resume, magnet support, zero ads, and a clean bright desktop interface." />
+  <meta property="og:title" content="UltraSpeedTorrent — Free High-Speed Torrent Client" />
+  <meta property="og:description" content="Blazing-fast downloads, zero bloat, auto-resume across restarts. Free standalone installer for Windows 10 & 11." />
+  <meta property="og:image" content="./assets/logo.png" />
+  <meta name="theme-color" content="#2563EB" />
+  <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
+  <link rel="icon" type="image/png" href="./assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Aurora -->
+  <div class="aurora aurora-1" aria-hidden="true"></div>
+  <div class="aurora aurora-2" aria-hidden="true"></div>
+
+  <!-- Sticky Glass Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        <img src="./assets/logo.png" alt="UltraSpeedTorrent logo" class="nav-logo" />
+        <div class="nav-brand-text">
+          <span class="brand-title">UltraSpeedTorrent</span>
+          <span class="brand-tag">FREE · v1.0.0</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#speed">Speed Engine</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#downloads" class="btn btn-primary btn-sm" id="navDownloadBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Free Download
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#speed">Speed Engine</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#faq">FAQ</a>
+      <a href="#downloads" class="btn btn-primary">Free Download</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="pill-badge">
+          <span class="pulse-dot"></span>
+          <span>100% Free Forever · Windows 10 &amp; 11 (64-bit)</span>
+        </div>
+
+        <h1 class="hero-title">
+          Blazing-Fast<br />
+          <span class="gradient-text">Torrent Downloads,</span><br />
+          Zero Bloat.
+        </h1>
+
+        <p class="hero-sub">
+          Engineered from scratch for raw throughput with adaptive BDP pipelining,
+          160-peer swarm scaling, instant auto-resume across restarts, and a clean
+          modern desktop interface — completely free with no ads or spyware.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" class="btn btn-primary btn-lg" data-dl-key="setup">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>
+              <strong>Download Setup Wizard</strong>
+              <small data-dl-meta="setup">v1.0.0 · 33.8 MB · Recommended</small>
+            </span>
+          </a>
+
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent.exe" class="btn btn-secondary btn-lg" data-dl-key="portable">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            Portable EXE
+          </a>
+        </div>
+
+        <div class="trust-row">
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            No Ads or Bundled Apps
+          </span>
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Auto-Resume Built In
+          </span>
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Zero Prerequisites
+          </span>
+        </div>
+      </div>
+
+      <!-- Interactive Live App Showcase Mockup -->
+      <div class="hero-visual">
+        <div class="app-window" aria-label="Interactive preview of the UltraSpeedTorrent Windows desktop interface">
+          <div class="app-titlebar">
+            <div class="win-brand">
+              <img src="./assets/logo.png" alt="" />
+              <span>UltraSpeedTorrent</span>
+            </div>
+            <div class="win-dots" aria-hidden="true">
+              <span></span><span></span><span class="close"></span>
+            </div>
+          </div>
+
+          <div class="app-body">
+            <aside class="mock-sidebar">
+              <div class="mock-brand">
+                <img src="./assets/logo.png" alt="" />
+                <div>
+                  <strong>ULTRASPEED</strong>
+                  <small>TURBO ENGINE</small>
+                </div>
+              </div>
+              <div class="mock-nav active"><span>All Torrents</span><b>2</b></div>
+              <div class="mock-nav"><span>Downloading</span><b>1</b></div>
+              <div class="mock-nav"><span>Completed</span><b>1</b></div>
+              <div class="mock-nav"><span>Seeding</span><b>0</b></div>
+              <div class="mock-pill">
+                <span class="dot"></span> Engine Online
+                <small>BDP · DHT · PEX</small>
+              </div>
+            </aside>
+
+            <div class="mock-main">
+              <div class="mock-cmd">
+                <div class="mock-input">Paste magnet:? URI or drop a .torrent file...</div>
+                <div class="mock-btn">+ Download</div>
+              </div>
+
+              <div class="mock-kpis">
+                <div class="mock-kpi blue">
+                  <small>DOWNLOAD</small>
+                  <strong id="mockDownSpeed">48.6 MB/s</strong>
+                  <span id="mockPeakSpeed">Peak: 54.2 MB/s</span>
+                </div>
+                <div class="mock-kpi indigo">
+                  <small>UPLOAD</small>
+                  <strong id="mockUpSpeed">4.8 MB/s</strong>
+                  <span>Sent: 1.24 GB</span>
+                </div>
+                <div class="mock-kpi graph">
+                  <small>LIVE BANDWIDTH</small>
+                  <svg id="mockGraph" viewBox="0 0 220 42" preserveAspectRatio="none">
+                    <defs>
+                      <linearGradient id="gArea" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#2563EB" stop-opacity="0.32" />
+                        <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <path id="mockArea" fill="url(#gArea)" d="M0,36 L30,28 L60,30 L90,18 L120,14 L150,19 L180,9 L220,11 L220,42 L0,42 Z" />
+                    <path id="mockLine" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M0,36 L30,28 L60,30 L90,18 L120,14 L150,19 L180,9 L220,11" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="mock-card active">
+                <div class="mock-ring">
+                  <svg viewBox="0 0 48 48">
+                    <circle cx="24" cy="24" r="19" fill="none" stroke="#E2ECF8" stroke-width="4.5" />
+                    <circle id="mockRingArc" cx="24" cy="24" r="19" fill="none" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="31" transform="rotate(-90 24 24)" />
+                  </svg>
+                  <span id="mockPct">74%</span>
+                </div>
+                <div class="mock-card-body">
+                  <div class="mock-card-top">
+                    <strong>Ubuntu-24.04-Desktop-amd64.iso</strong>
+                    <span class="mock-badge">DOWNLOADING</span>
+                  </div>
+                  <div class="mock-bar"><span id="mockBarFill" style="width:74%"></span></div>
+                  <div class="mock-meta">
+                    <span id="mockSize">4.30 / 5.82 GB</span>
+                    <span id="mockPeers">42 / 96 peers</span>
+                    <span>ETA 32s</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mock-card done">
+                <div class="mock-ring">
+                  <svg viewBox="0 0 48 48">
+                    <circle cx="24" cy="24" r="19" fill="none" stroke="#0284C7" stroke-width="4.5" />
+                  </svg>
+                  <span>100%</span>
+                </div>
+                <div class="mock-card-body">
+                  <div class="mock-card-top">
+                    <strong>Blender-4.3-Windows-x64.zip</strong>
+                    <span class="mock-badge done">COMPLETED</span>
+                  </div>
+                  <div class="mock-bar"><span style="width:100%;background:linear-gradient(90deg,#0284C7,#0EA5E9)"></span></div>
+                  <div class="mock-meta">
+                    <span>386 / 386 MB</span>
+                    <span>Saved to Downloads</span>
+                    <span>Verified ✓</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-chip chip-1">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span><strong>Adaptive BDP</strong> Pipeline</span>
+        </div>
+        <div class="floating-chip chip-2">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span><strong>Clean &amp; Free</strong> — Zero Ads</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="stats-strip container reveal">
+      <div class="stat-item">
+        <span class="stat-num">160</span>
+        <span class="stat-label">Max Simultaneous Peers</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">200</span>
+        <span class="stat-label">Block Pipeline / Fast Peer</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">3.2 MB</span>
+        <span class="stat-label">In-Flight Buffer / Peer</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">$0</span>
+        <span class="stat-label">Free Forever · Zero Ads</span>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section container" id="features">
+      <div class="section-head reveal">
+        <span class="eyebrow">EVERYTHING YOU NEED</span>
+        <h2>Built for Speed. Designed for Simplicity.</h2>
+        <p>Every feature is focused on getting your files faster with a clean, distraction-free desktop experience.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="f-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Adaptive BDP Pipelining</h3>
+          <p>Dynamically tunes in-flight 16 KB block requests using real-time measured RTT and throughput, ramping up to 200 blocks per fast peer.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="f-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          </div>
+          <h3>Auto-Resume Across Restarts</h3>
+          <p>Saves your active list, cached <code>.torrent</code> metadata, and fast-resume bitfield automatically. Close or reboot anytime — downloads pick right back up.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="f-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+          </div>
+          <h3>Native .torrent &amp; Magnet Support</h3>
+          <p>Double-click any <code>.torrent</code> file or click a <code>magnet:</code> link in your browser to launch and download directly inside the desktop app.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="f-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"/></svg>
+          </div>
+          <h3>Trackers, DHT &amp; Peer Exchange</h3>
+          <p>Combines parallel HTTP/UDP trackers (BEP 15), Kademlia DHT (BEP 5), active PEX broadcasts (BEP 11), and BEP 9 magnet metadata discovery.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="f-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h3>Live Speed Graph &amp; Inspector</h3>
+          <p>Track real-time download/upload rates, downloaded vs. total file size, ETA, individual file progress, peer pipeline depth, and piece maps.</p>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="f-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <h3>100% Standalone &amp; Clean</h3>
+          <p>Zero external runtime installs, zero ad banners, zero crypto miners, zero popups. Lazy LRU disk handles keep large 90+ GB torrents smooth and responsive.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Speed Architecture Visual Section -->
+    <section class="section speed-section" id="speed">
+      <div class="container speed-grid">
+        <div class="speed-copy reveal">
+          <span class="eyebrow">TURBO ENGINE ARCHITECTURE</span>
+          <h2>Why UltraSpeedTorrent Hits Higher Speeds Faster</h2>
+          <p>
+            Most basic clients request only a few blocks at a time and stall when a peer
+            chokes or slows down. UltraSpeedTorrent pairs an instant 48-block burst with
+            adaptive BDP pipelining, corked TCP bursts, rapid 2.5 s stale-request recovery,
+            and smart choked-peer rotation.
+          </p>
+
+          <ul class="check-list">
+            <li><strong>48-block instant burst</strong> (768 KB in-flight immediately on unchoke)</li>
+            <li><strong>Corked TCP request batching</strong> minimizes packet overhead</li>
+            <li><strong>Endgame mode</strong> cancels duplicate tail blocks for snappy completion</li>
+            <li><strong>Private-torrent safe</strong> — never mixes public trackers into private swarms</li>
+          </ul>
+        </div>
+
+        <div class="bench-card reveal">
+          <div class="bench-head">
+            <strong>In-Flight Request Pipeline Depth</strong>
+            <span>per fast peer (16 KB blocks)</span>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span><strong>UltraSpeedTorrent v1.0</strong> (Adaptive BDP)</span>
+              <b class="accent">200 blocks · 3.20 MB</b>
+            </div>
+            <div class="bar-track"><div class="bar-fill best" style="--w:100%"></div></div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Standard Fixed Pipeline</span>
+              <b>64 blocks · 1.00 MB</b>
+            </div>
+            <div class="bar-track"><div class="bar-fill" style="--w:32%"></div></div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Basic Client Queue</span>
+              <b>16 blocks · 256 KB</b>
+            </div>
+            <div class="bar-track"><div class="bar-fill muted" style="--w:10%"></div></div>
+          </div>
+
+          <p class="bench-note">
+            Higher pipelining hides network round-trip latency (RTT) on high-speed fiber links. Actual download speeds depend on available seeders and ISP routing.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Center -->
+    <section class="section container" id="downloads">
+      <div class="section-head reveal">
+        <span class="eyebrow">FREE DOWNLOAD CENTER</span>
+        <h2>Get UltraSpeedTorrent for Windows</h2>
+        <p>Choose the package that fits you best. All packages are self-contained, free forever, and require no extra installs.</p>
+      </div>
+
+      <div class="dl-grid">
+        <!-- Recommended Setup Wizard -->
+        <article class="dl-card featured reveal">
+          <div class="dl-ribbon">RECOMMENDED</div>
+          <div class="dl-icon">
+            <img src="./assets/logo.png" alt="UltraSpeedTorrent" />
+          </div>
+          <h3>Setup Wizard</h3>
+          <p class="dl-file">UltraSpeedTorrent-Setup.exe</p>
+          <p class="dl-desc">Standard Windows installer wizard with folder picker, Desktop &amp; Start Menu shortcuts, <code>.torrent</code> / <code>magnet:</code> association, and Add/Remove Programs uninstaller.</p>
+          <div class="dl-specs">
+            <span data-dl-size="setup">33.8 MB</span>
+            <span>Windows 10/11</span>
+            <span>x64</span>
+          </div>
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" class="btn btn-primary btn-block" data-dl-key="setup">
+            Download Setup Wizard
+          </a>
+        </article>
+
+        <!-- Portable EXE -->
+        <article class="dl-card reveal">
+          <div class="dl-icon soft">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Portable EXE</h3>
+          <p class="dl-file">UltraSpeedTorrent.exe</p>
+          <p class="dl-desc">One standalone executable file you can run immediately from anywhere or share directly on a USB drive — no installation step needed.</p>
+          <div class="dl-specs">
+            <span data-dl-size="portable">33.5 MB</span>
+            <span>Windows 10/11</span>
+            <span>No Install</span>
+          </div>
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent.exe" class="btn btn-secondary btn-block" data-dl-key="portable">
+            Download Portable EXE
+          </a>
+        </article>
+
+        <!-- MSI Installer -->
+        <article class="dl-card reveal">
+          <div class="dl-icon soft">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <h3>MSI Package</h3>
+          <p class="dl-file">UltraSpeedTorrent-1.0.0.msi</p>
+          <p class="dl-desc">Standard Windows Installer database ideal for scripted or managed per-user deployment with automatic shortcut and association setup.</p>
+          <div class="dl-specs">
+            <span data-dl-size="msi">33.3 MB</span>
+            <span>Windows 10/11</span>
+            <span>MSI</span>
+          </div>
+          <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-1.0.0.msi" class="btn btn-secondary btn-block" data-dl-key="msi">
+            Download MSI Installer
+          </a>
+        </article>
+      </div>
+
+      <!-- SHA-256 Checksum Verification -->
+      <div class="checksum-box reveal">
+        <div class="checksum-head">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <strong>SHA-256 Integrity Checksums</strong>
+          <span>Verify your download with <code>Get-FileHash -Algorithm SHA256</code></span>
+        </div>
+        <div class="checksum-list">
+          <div class="checksum-row">
+            <span class="ck-name">UltraSpeedTorrent-Setup.exe</span>
+            <code class="ck-hash" data-ck="setup">3f5f772d6f791673e52f294aa5521bee9402aa09650dbdb2a2698f101b0252a5</code>
+            <button class="copy-btn" data-copy-key="setup" type="button">Copy</button>
+          </div>
+          <div class="checksum-row">
+            <span class="ck-name">UltraSpeedTorrent.exe</span>
+            <code class="ck-hash" data-ck="portable">ff2def69e7614a9b5bc6021b67f25cba00eaabda011877034f7ff07c65738a30</code>
+            <button class="copy-btn" data-copy-key="portable" type="button">Copy</button>
+          </div>
+          <div class="checksum-row">
+            <span class="ck-name">UltraSpeedTorrent-1.0.0.msi</span>
+            <code class="ck-hash" data-ck="msi">64ecda400a48059321e6f276d38b04bf5670d6b123553620e735936ea5140681</code>
+            <button class="copy-btn" data-copy-key="msi" type="button">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Quick Start -->
+    <section class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">QUICK START</span>
+        <h2>Up and Downloading in 15 Seconds</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <span class="step-num">01</span>
+          <h3>Download Free</h3>
+          <p>Grab <strong>UltraSpeedTorrent-Setup.exe</strong> (recommended) or the single-file portable EXE above.</p>
+        </div>
+        <div class="step-card reveal">
+          <span class="step-num">02</span>
+          <h3>Run the Wizard</h3>
+          <p>Click through the clean bright-blue setup wizard. No admin password or extra runtimes needed.</p>
+        </div>
+        <div class="step-card reveal">
+          <span class="step-num">03</span>
+          <h3>Unleash Full Speed</h3>
+          <p>Double-click any <code>.torrent</code> file or paste a <code>magnet:</code> link — progress auto-saves every few seconds.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section container" id="faq">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Common Questions</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <details class="faq-item" open>
+          <summary>Is UltraSpeedTorrent really 100% free?</summary>
+          <p>Yes. UltraSpeedTorrent is completely free to download, use, and share with friends. There are no subscription fees, no banner ads, no trial timers, and no bundled third-party software.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What if Windows SmartScreen warns about an unrecognized app?</summary>
+          <p>Because UltraSpeedTorrent is a new independent app without an expensive EV code-signing certificate yet, Windows SmartScreen may show a notice on first launch. You can verify the exact SHA-256 checksum above, then click <strong>More info → Run anyway</strong>.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Will my downloads resume if I close the app or restart my PC?</summary>
+          <p>Yes. UltraSpeedTorrent saves your transfer queue, a cached copy of every <code>.torrent</code> file, and a fast-resume bitfield in <code>%LocalAppData%\UltraSpeedTorrent\session.json</code>. Active downloads resume automatically next time you open the app, while paused downloads stay paused.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Does it work with magnet links and large 50–100 GB torrents?</summary>
+          <p>Yes. It implements BEP 9 (<code>ut_metadata</code>), BEP 5 DHT, and BEP 11 PEX for magnet links, and uses lazy LRU disk handles with sparse-file awareness so multi-file torrents over 90 GB open instantly without freezing.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I uninstall UltraSpeedTorrent?</summary>
+          <p>Open Windows <strong>Settings → Apps → Installed apps</strong>, find <strong>UltraSpeedTorrent</strong>, and click <strong>Uninstall</strong>. Your downloaded files in your Downloads folder are never touched.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="container cta-banner reveal">
+      <div class="cta-inner">
+        <img src="./assets/logo.png" alt="UltraSpeedTorrent" class="cta-logo" />
+        <div>
+          <h2>Ready for Faster, Cleaner Downloads?</h2>
+          <p>Download UltraSpeedTorrent v1.0.0 free for Windows 10 &amp; 11 — takes less than 15 seconds.</p>
+        </div>
+        <a href="https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe" class="btn btn-white btn-lg" data-dl-key="setup">
+          Free Download
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/logo.png" alt="UltraSpeedTorrent" />
+        <div>
+          <strong>UltraSpeedTorrent</strong>
+          <p>Free high-speed BitTorrent client for Windows 10 &amp; 11 (64-bit).</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#speed">Speed Engine</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 UltraSpeedTorrent · Version 1.0.0 · Free to use and share</span>
+      <span>Built for speed. Use only for lawful, authorized downloads.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

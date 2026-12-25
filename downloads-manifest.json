@@ -1,0 +1,41 @@
+﻿{
+    "appName":  "UltraSpeedTorrent",
+    "version":  "1.0.0",
+    "platform":  "Windows 10 / 11 (64-bit)",
+    "generatedAt":  "2026-12-25T07:11:13.8298158Z",
+    "downloads":  [
+                      {
+                          "key":  "setup",
+                          "file":  "UltraSpeedTorrent-Setup.exe",
+                          "label":  "Windows Installation Wizard",
+                          "recommended":  true,
+                          "sizeBytes":  35491328,
+                          "sizeText":  "33.8 MB",
+                          "sha256":  "3f5f772d6f791673e52f294aa5521bee9402aa09650dbdb2a2698f101b0252a5",
+                          "url":  "https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-Setup.exe",
+                          "updatedAt":  "2026-12-25T07:07:02.8637031Z"
+                      },
+                      {
+                          "key":  "portable",
+                          "file":  "UltraSpeedTorrent.exe",
+                          "label":  "Portable Single-File EXE",
+                          "recommended":  false,
+                          "sizeBytes":  35121664,
+                          "sizeText":  "33.5 MB",
+                          "sha256":  "ff2def69e7614a9b5bc6021b67f25cba00eaabda011877034f7ff07c65738a30",
+                          "url":  "https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent.exe",
+                          "updatedAt":  "2026-12-25T07:07:11.9169817Z"
+                      },
+                      {
+                          "key":  "msi",
+                          "file":  "UltraSpeedTorrent-1.0.0.msi",
+                          "label":  "Windows MSI Installer",
+                          "recommended":  false,
+                          "sizeBytes":  34889728,
+                          "sizeText":  "33.3 MB",
+                          "sha256":  "64ecda400a48059321e6f276d38b04bf5670d6b123553620e735936ea5140681",
+                          "url":  "https://github.com/Ranjith0605/ultraspeedtorrent/releases/latest/download/UltraSpeedTorrent-1.0.0.msi",
+                          "updatedAt":  "2026-12-25T07:07:15.7090000Z"
+                      }
+                  ]
+}
